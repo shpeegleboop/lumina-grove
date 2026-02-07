@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #07070a;
+  --color-void-light: #0f0f18;
+  --color-void-lighter: #1a1a2e;
+  --color-grove-teal: #4adeab;
+  --color-grove-teal-dim: #2dd4a0;
+  --color-grove-purple: #a78bfa;
+  --color-grove-purple-dim: #8b5cf6;
+  --color-grove-gold: #fbbf24;
+  --color-grove-gold-dim: #f59e0b;
+  --color-grove-pink: #f472b6;
+  --color-grove-pink-dim: #ec4899;
+  --color-grove-ice: #67e8f9;
+  --color-grove-ice-dim: #22d3ee;
+  --color-grove-crimson: #f87171;
+  --color-grove-white: #f4f4fa;
+  --color-panel: #111122;
+  --color-panel-border: #2a2a4a;
+  --font-family-display: "Segoe UI", system-ui, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-void);
+  color: var(--color-grove-white);
+  font-family: var(--font-family-display);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-void-light);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-panel-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-grove-purple-dim);
+}
